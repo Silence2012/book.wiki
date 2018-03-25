@@ -1,2 +1,3 @@
-word
-multiplexing
+word  
+multiplexing  
+semantics
