@@ -1,3 +1,4 @@
 word  
 multiplexing  
-semantics
+semantics  
+intricacy
