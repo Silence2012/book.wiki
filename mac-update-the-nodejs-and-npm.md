@@ -25,5 +25,5 @@ $ sudo npm install npm@latest -g
 
 第七步，验证
 
-node -v . 
+node -v   
 npm -v
