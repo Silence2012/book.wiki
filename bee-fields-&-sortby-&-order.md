@@ -1,0 +1,1 @@
+http://localhost:8080/v1/app?fields=AppCode&sortby=AppName&order=asc&sortby=AppCode&order=desc
